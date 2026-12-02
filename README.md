@@ -3,7 +3,7 @@
     <img src="./assets/logo.svg" alt="XiaoVerse API Logo" width="84" height="84" />
   </a>
   <h1>XiaoVerse API</h1>
-  <p><strong>小世界 API — 极简、稳定、按次透明计费的统一 AI 模型接口网关</strong></p>
+  <p><strong>小世界 API — 极简、稳定、人民币透明计费的统一 AI 模型接口网关</strong></p>
   <p>
     <a href="https://www.xiaoverse.com">官方网站</a> ·
     <a href="https://www.xiaoverse.com/pricing">模型与价目表</a> ·
@@ -19,7 +19,7 @@
 **XiaoVerse API**（[https://www.xiaoverse.com](https://www.xiaoverse.com)）提供兼容 **OpenAI API 协议** 的统一多模型接口服务，支持一套 API Key 无缝接入多款前沿语言与深度推理模型，适用于日常对话、长文写作、代码辅助与自动化工作流。
 
 - **标准兼容**：全面兼容 OpenAI `/v1/chat/completions` 与 `/v1/models` 接口规范，开箱适配主流桌面客户端与开发框架。
-- **透明按次计费**：直接采用**人民币（`¥`）**明码标价，全站模型低至 **`¥0.02 / 次`** 起，余额永不过期。
+- **透明按量计费**：直接采用**人民币（`¥`）**按实际 Token 用量明码标价，支持提示词缓存低至 0.5 折起，余额永不过期。
 - **开箱体验**：新用户注册即赠 **`¥0.10`** 体验额度；通过邀请链接注册，邀请人与受邀人可额外各得 **`¥0.10`**。
 
 ---
@@ -33,7 +33,7 @@
 | **模型列表端点** | `https://www.xiaoverse.com/v1/models` | 可自动拉取当前所有可用模型 ID |
 | **API Key** | `sk-...` | 登录 [官网控制台](https://www.xiaoverse.com/keys/) → 创建令牌获取 |
 
-> 完整实时模型清单与各档位按次价格请查看：[https://www.xiaoverse.com/pricing](https://www.xiaoverse.com/pricing)
+> 完整实时模型清单与输入/输出/缓存单价请查看：[https://www.xiaoverse.com/pricing](https://www.xiaoverse.com/pricing)
 
 ---
 
