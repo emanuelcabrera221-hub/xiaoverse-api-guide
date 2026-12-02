@@ -12,7 +12,7 @@ if (!apiKey) {
   process.exit(1);
 }
 
-const model = process.env.XIAOVERSE_MODEL || "gemini-3.5-flash-lite";
+const model = process.env.XIAOVERSE_MODEL || "gemini-4-hydrogen-low";
 
 const response = await fetch("https://www.xiaoverse.com/v1/chat/completions", {
   method: "POST",

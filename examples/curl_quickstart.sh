@@ -2,7 +2,7 @@
 set -euo pipefail
 
 : "${XIAOVERSE_API_KEY:?Please set XIAOVERSE_API_KEY (e.g. export XIAOVERSE_API_KEY=sk-your-api-key)}"
-MODEL="${XIAOVERSE_MODEL:-gemini-3.5-flash-lite}"
+MODEL="${XIAOVERSE_MODEL:-gemini-4-hydrogen-low}"
 
 curl -fsS https://www.xiaoverse.com/v1/chat/completions \
   -H "Content-Type: application/json" \

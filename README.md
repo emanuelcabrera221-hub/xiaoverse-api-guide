@@ -19,7 +19,7 @@
 **XiaoVerse API**（[https://www.xiaoverse.com](https://www.xiaoverse.com)）提供兼容 **OpenAI API 协议** 的统一多模型接口服务，支持一套 API Key 无缝接入多款前沿语言与深度推理模型，适用于日常对话、长文写作、代码辅助与自动化工作流。
 
 - **标准兼容**：全面兼容 OpenAI `/v1/chat/completions` 与 `/v1/models` 接口规范，开箱适配主流桌面客户端与开发框架。
-- **透明按次计费**：直接采用**人民币（`¥`）**明码标价，全站模型低至 **`¥0.01 / 次`** 起，余额永不过期。
+- **透明按次计费**：直接采用**人民币（`¥`）**明码标价，全站模型低至 **`¥0.02 / 次`** 起，余额永不过期。
 - **开箱体验**：新用户注册即赠 **`¥0.10`** 体验额度；通过邀请链接注册，邀请人与受邀人可额外各得 **`¥0.10`**。
 
 ---
@@ -43,7 +43,7 @@
 1. 打开 **设置 → 模型服务 → 添加自定义提供商**（类型选 `OpenAI`）；
 2. **API 密钥**：粘贴你在 [XiaoVerse 令牌页](https://www.xiaoverse.com/keys/) 创建的 `sk-...` 密钥；
 3. **API 地址**：填写 `https://www.xiaoverse.com`（若下方预览未自动带 `/v1/chat/completions`，则改为 `https://www.xiaoverse.com/v1`）；
-4. 点击 **管理** 自动拉取或手动添加模型 ID（例如 `gemini-3.5-flash-lite`、`claude-sonnet-5-5-medium` 等），即可开始对话。
+4. 点击 **管理** 自动拉取或手动添加模型 ID（例如 `gemini-4-hydrogen-low`、`claude-sonnet-5-5-low` 等），即可开始对话。
 
 ### 2. ChatBox / NextChat
 1. 打开 **设置 → 模型提供方**，选择 **OpenAI API（或自定义提供方）**；
@@ -78,7 +78,7 @@ curl https://www.xiaoverse.com/v1/chat/completions \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer ${XIAOVERSE_API_KEY}" \
   -d '{
-    "model": "gemini-3.5-flash-lite",
+    "model": "gemini-4-hydrogen-low",
     "messages": [
       {"role": "user", "content": "你好，请用一句话介绍自己。"}
     ],
@@ -104,7 +104,7 @@ client = OpenAI(
 )
 
 stream = client.chat.completions.create(
-    model="gemini-3.5-flash-lite",
+    model="gemini-4-hydrogen-low",
     messages=[{"role": "user", "content": "你好，介绍一下你自己。"}],
     stream=True,
 )

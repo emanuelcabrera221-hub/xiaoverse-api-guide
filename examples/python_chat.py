@@ -17,7 +17,7 @@ def main() -> None:
         print("Error: please set the XIAOVERSE_API_KEY environment variable.", file=sys.stderr)
         sys.exit(1)
 
-    model = os.getenv("XIAOVERSE_MODEL", "gemini-3.5-flash-lite")
+    model = os.getenv("XIAOVERSE_MODEL", "gemini-4-hydrogen-low")
 
     client = OpenAI(
         api_key=api_key,
